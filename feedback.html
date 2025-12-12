@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обратная связь - Московский Обед</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .feedback-form {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(52, 152, 219, 0.1);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    .form-group {
+      margin-bottom: 20px;
+    }
+    
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      color: #2c3e50;
+      font-weight: 600;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #e8f4fc;
+      border-radius: 8px;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+    }
+    
+    .radio-group {
+      display: flex;
+      gap: 20px;
+      margin-top: 10px;
+    }
+    
+    .radio-group input {
+      width: auto;
+    }
+    
+    .radio-group label {
+      display: inline;
+      margin-left: 5px;
+      font-weight: normal;
+    }
+    
+    .form-group-checkbox {
+      display: flex;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+    
+    .form-group-checkbox input {
+      width: auto;
+      margin-right: 10px;
+    }
+    
+    .submit-btn {
+      width: 100%;
+      padding: 15px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    
+    .submit-btn:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="logo"><a href="index.html" style="color: white; text-decoration: none;">Московский Обед</a></h1>
+    <nav>
+      <a href="index.html#about">О нас</a> 
+      <a href="index.html#menu">Меню</a>
+      <a href="index.html#delivery">Доставка</a>
+      <a href="feedback.html">Обратная связь</a>
+      <a href="login.html">Вход</a>
+      <a href="index.html#contacts">Контакты</a> 
+    </nav>
+  </header>
+
+  <main>
+    <section id="feedback-form">
+      <h2>Форма обратной связи</h2>
+      <form action="https://httpbin.org/post" method="POST" class="feedback-form" enctype="multipart/form-data">
+        <div class="form-group">
+          <label for="fullName">ФИО:</label>
+          <input placeholder="Иванов Иван Иванович" type="text" id="fullName" name="fullName" required>
+        </div>
+
+        <div class="form-group"> 
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label>Откуда узнали о нас?</label>
+          <div class="radio-group">
+            <input type="radio" id="source_friends" name="source" value="friends">
+            <label for="source_friends">От друзей</label>
+            <input type="radio" id="source_internet" name="source" value="internet">
+            <label for="source_internet">Из интернета</label>
+            <input type="radio" id="source_ad" name="source" value="ad">
+            <label for="source_ad">Реклама</label>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="appealType">Тип обращения:</label>
+          <select id="appealType" name="appealType">
+            <option value="complaint">Жалоба</option>
+            <option value="suggestion">Предложение</option>
+          </select>
+        </div>
+
+        <div class="form-group"> 
+          <label for="message">Текст сообщения:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="attachment">Вложение:</label>
+          <input type="file" id="attachment" name="attachment">
+        </div>
+
+        <div class="form-group-checkbox">
+          <input type="checkbox" id="consent" name="consent" required>
+          <label for="consent">Даю согласие на обработку персональных данных</label>
+        </div>
+
+        <button type="submit" class="submit-btn">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <p>Телефон: <a href="tel:+79990001122">+7 (999) 000-11-22</a></p>
+    <p>Email: <a href="mailto:info@mosobed.ru">info@mosobed.ru</a></p>
+    <p>© 2025 Московский Обед</p>
+  </footer>
+</body>
+</html>

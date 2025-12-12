@@ -1,0 +1,92 @@
+/* Сбрасываем стандартные отступы у body и html */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Контейнер, который занимает весь экран и центрирует содержимое */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url('https://img.freepik.com/free-photo/lunchbox-copybooks-stationery-table_23-2148179067.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Стили для самой формы входа */
+.login-form {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Стили для заголовка формы */
+.login-form h2 {
+    margin-bottom: 25px;
+    color: #2c3e50;
+}
+
+/* Стили для группы элементов (метка + поле ввода) */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+/* Стили для меток полей ввода */
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* Стили для полей ввода (логин, пароль) */
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e8f4fc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Стили для группы с чекбоксом */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* Стили для метки чекбокса */
+.checkbox-group label {
+    margin-left: 10px;
+    color: #2c3e50;
+}
+
+/* Стили для кнопки "Войти" */
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Эффект при наведении на кнопку */
+button:hover {
+    background-color: #2980b9;
+}
